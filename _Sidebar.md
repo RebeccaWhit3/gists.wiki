@@ -1,4 +1,4 @@
 # Links
 
-- [home](home)
+- [Wiki/Home](home)
 - [RebeccaWhit3](https://github.com/RebeccaWhit3)
