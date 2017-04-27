@@ -1,3 +1,4 @@
-# Title
-[home](home)
-[RebeccaWhit3](https://github.com/RebeccaWhit3)
+# Links
+
+- [home](home)
+- [RebeccaWhit3](https://github.com/RebeccaWhit3)
