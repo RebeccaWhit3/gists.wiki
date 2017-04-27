@@ -3,6 +3,10 @@ Top Searches on Soundcloud
 2017-04-26-22-22
 ------------------------------
 
+### Also see:
+
+- [CSV version (filter this list by keyword)](https://github.com/RebeccaWhit3/gists/blob/master/top%20500%20soundcloud%20search%20queries%20%5B2017-04-26-22-07%5D.csv)
+
 ### Index of top search queries:
 
 1. lil uzi vert
