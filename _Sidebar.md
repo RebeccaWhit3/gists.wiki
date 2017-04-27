@@ -12,4 +12,4 @@
 
 ### Soundcloud
 
-- [Top Search Queries: `1`-`499`](https://github.com/RebeccaWhit3/gists/wiki/Soundcloud,-Top-Search-Queries,-2017---04---26---22---22)
+- [Top Search Queries: `1`..`499`](https://github.com/RebeccaWhit3/gists/wiki/Soundcloud,-Top-Search-Queries,-2017---04---26---22---22)
