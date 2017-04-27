@@ -1,6 +1,6 @@
 Top Searches on Soundcloud
 ==========================
-2017-04_APR-26_Wednesday-22-02
+2017-04-26-22-22
 ------------------------------
 
 ### Index of top search queries:
